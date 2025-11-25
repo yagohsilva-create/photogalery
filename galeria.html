@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Gallery</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Inter", sans-serif;
+        }
+
+        body {
+            background: #f1f1f1;
+            color: #333;
+        }
+
+        header {
+            width: 100%;
+            background: #fff;
+            padding: 15px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .left-area {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .icon {
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        nav {
+            display: flex;
+            gap: 18px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #666;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+
+        nav a.active {
+            border: 2px solid #b8b8ff;
+            background: #e8e8ff;
+            color: #333;
+        }
+
+        .search-box input {
+            width: 420px;
+            padding: 10px 14px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+
+        .profile img {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .container {
+            width: 100%;
+            padding: 30px 50px;
+        }
+
+        h1 {
+            font-size: 26px;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .selected {
+            border: 3px solid #a570ff;
+        }
+
+        .avatar-small {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 3px solid #fff;
+        }
+
+        .card img {
+            width: 100%;
+            height: 185px;
+            object-fit: cover;
+        }
+
+        .info {
+            padding: 15px;
+        }
+
+        .info h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .tag {
+            background: #e6e6e6;
+            padding: 4px 8px;
+            border-radius: 5px;
+            font-size: 12px;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            color: #777;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="left-area">
+            <span class="icon">📷</span>
+
+            <nav>
+                <a class="active">Home</a>
+                <a>Galeria</a>
+            </nav>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Pesquise por imagens e coleções">
+        </div>
+
+        <div class="profile">
+            <img src="https://via.placeholder.com/40">
+        </div>
+    </header>
+
+    <div class="container">
+        <h1>Galeria</h1>
+
+        <div class="grid">
+
+            <div class="card selected">
+                <img src="workspaeeletrica.png" alt="">
+                <img class="avatar-small" src="https://via.placeholder.com/40">
+
+                <div class="info">
+                    <h3>Workspace elétrica</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="dark and red.png" alt="">
+                <img class="avatar-small" src="https://via.placeholder.com/40">
+
+                <div class="info">
+                    <h3>Dark and red</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="organizacaoegrids..png">
+                <img class="avatar-small" src="https://via.placeholder.com/40">
+
+                <div class="info">
+                    <h3>Organização & grids</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="colmeia.png">
+                <div class="info">
+                    <h3>Colméia</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="setupdeescritor.png">
+                <div class="info">
+                    <h3>Setup de escritor</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="ergonomiaecores.png">
+                <div class="info">
+                    <h3>Ergonomia e cores</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="showdeluz.png">
+                <div class="info">
+                    <h3>Show de luzes</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="deeppurple.png">
+                <div class="info">
+                    <h3>Deep purple</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="multi-screen.png">
+                <div class="info">
+                    <h3>Multi-Screen</h3>
+                    <span class="tag">TAG</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>© 2025 - Web Gallery</footer>
+
+</body>
+</html>
